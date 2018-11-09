@@ -14,7 +14,7 @@ The top tray of the Resource View provides options to work with the data in othe
 
 2. To add an annotation, select **Annotate**. There is more detail for this function under **Add an Annotation.**
 
-![4.3 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.3_annotated.3.png)
+![4.3 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.3_annotated.png)
 
 
 3. By clicking **Export**, you can download the object you are viewing. Exporting a resource will download a folder containing .json files that compromise metadata and the images associated with the resource.
