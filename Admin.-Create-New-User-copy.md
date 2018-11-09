@@ -11,7 +11,7 @@ To create a New User:
 
 2. Once on the **All Users** landing page, click over to **Create.**  
 
-![2.2 Annotated](../images/Admin%20Tasks%20Annotated/2.2_annotated.1.png?raw=true)
+![2.2 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/2.2_annotated.1.png)
 
 3. Here, you can enter the **name, email** and **password** for the new user account.
 
