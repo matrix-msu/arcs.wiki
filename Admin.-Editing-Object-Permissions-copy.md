@@ -4,4 +4,4 @@ The "Request User Access" Button does not do anything? As an admin I still canno
 
 When I click "Request User Access" this appears on the next page I navigate to
 
-![12_image.1](../images/Admin%20Tasks%20Annotated/12_image.1.png?raw=true)
+![12_image.1](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/12_image.1.png)
