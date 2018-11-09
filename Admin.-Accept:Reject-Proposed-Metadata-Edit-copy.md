@@ -5,7 +5,7 @@ Because ARCS is centered around user-generated content, users have the ability t
 To approve or reject proposed metadata edits,
 1. Navigate to the drop-down menu under your name and select **Metadata.**
 
-![7.1 Annotated](../images/Admin%20Tasks%20Annotated/7.1_annotated.1.png?raw=true)
+![7.1 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/7.1_annotated.1.png)
 
 2. This will bring you to a table of the processed edits to metadata across the project. This list will show the **Resource Known Identifier**, the **Username** that made the edit, the **Metadata Known Identifier**, the metadata **Field Name** that was edited, the **Old Value** and the edited **New Value.**
 
