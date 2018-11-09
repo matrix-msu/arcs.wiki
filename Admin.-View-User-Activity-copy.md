@@ -10,7 +10,7 @@ To view user activity,
 
 2. On the **User Activity** landing page you can view activities of ARCS users.
 
-![6.2 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/6.2_annotated.1.png)
+![6.2 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/6.2_annotation.png)
 
 3. Under **Sort By** you can choose how you view these activities. The default activity shown is **All Activity.**
 
@@ -36,4 +36,4 @@ For detailed information about the activity history of one user,
 
 3. Here you can view a log of all of their actions while a researcher on ARCS
 
-![6.8 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/6.8_annotated.1.png)
+![6.8 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/6.8.1.png)
