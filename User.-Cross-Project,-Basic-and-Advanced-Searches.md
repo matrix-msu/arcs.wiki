@@ -16,19 +16,19 @@ Once your results are generated you can:
 
 1. **Filter** them by the fields at the top of the results page: select the specific **Season, Resource type, Excavation Unit** or the **Resource Creator.**
 
-![18.2 Annotated](../images/User%20Tasks%20Annotated/18.2_annotated.png?raw=true)
+![18.2 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/18.2_annotated.png)
 
 2. **Sort by** ascending or descending as well as select the viewing option to be either "Simple" or "Detailed."
 
-![18.3 Annotated](../images/User%20Tasks%20Annotated/18.3_annotated.png?raw=true)
+![18.3 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/18.3_annotated.png)
 
 3. Simple View:
 
-![18.4 Annotated](../images/User%20Tasks%20Annotated/18.4_annotated.png?raw=true)
+![18.4 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/18.4_annotated.png)
 
 4. Detailed View:
 
-![18.5 Annotated](../images/User%20Tasks%20Annotated/18.5_annotated.png?raw=true)
+![18.5 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/18.5_annotated.png)
 
 Advanced Cross-Project Search:
 
