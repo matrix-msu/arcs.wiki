@@ -4,47 +4,47 @@ The interface to view details about a resource is called the **Resource View.** 
 
 The top tray of the Resource View provides options to work with the data in other locations.
 
-![4.1 Annotated](../images/User%20Tasks%20Annotated/4.1_annotated.2.png?raw=true)
+![4.1 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.1_annotated.2.png)
 
 
 1. You can save the object to a collection by selecting **Add To Collection** and either searching for a known collection or creating a new collection
 
-![4.2 Annotated](../images/User%20Tasks%20Annotated/4.2_annotated.2.png?raw=true)
+![4.2 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.2_annotated.2.png)
 
 
 2. To add an annotation, select **Annotate**. There is more detail for this function under **Add an Annotation.**
 
-![4.3 Annotated](../images/User%20Tasks%20Annotated/4.3_annotated.2.png?raw=true)
+![4.3 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.3_annotated.3.png)
 
 
 3. By clicking **Export**, you can download the object you are viewing. Exporting a resource will download a folder containing .json files that compromise metadata and the images associated with the resource.
 
-![4.4 Annotated](../images/User%20Tasks%20Annotated/4.4_annotated.2.png?raw=true)
+![4.4 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.4_annotated.2.png)
 
 
 The object will be displayed in an interactive inset to the left of the page.
 
-![4.5 Annotated](../images/User%20Tasks%20Annotated/4.5_annotated.2.png?raw=true)
+![4.5 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.5_annotated.2.png)
 
 
 1. Here you can scroll around the image using your mouse.
 
-![4.6 Annotated](../images/User%20Tasks%20Annotated/4.6_annotated.png?raw=true)
+![4.6 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.6_annotated.2.png)
 
 
 2. Underneath the image, there are options to **zoom in or out.**
 
-![4.7 Annotated](../images/User%20Tasks%20Annotated/4.7_annotated.png?raw=true)
+![4.7 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.7_annotated.2.png)
 
 
 Make it **full screen,**
 
-![4.8 Annotated](../images/User%20Tasks%20Annotated/4.8_annotated.png?raw=true)
+![4.8 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.8_annotated.2.png)
 
 
 and **rotate.**
 
-![4.9 Annotated](../images/User%20Tasks%20Annotated/4.9_annotated.png?raw=true)
+![4.9 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.9_annotated.2.png)
 
 
 3. To reset the resource to the original zoom and rotation, click the **Refresh Arrows** in the bottom tray.
