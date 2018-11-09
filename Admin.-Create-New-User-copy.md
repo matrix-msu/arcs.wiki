@@ -6,7 +6,7 @@ To create a New User:
 
 1. Click  **Users**  on the drop-down menu below your name on any ARCS page.
 
-![2.1 Annotated](../images/Admin%20Tasks%20Annotated/2.1_annotated.1.png?raw=true)
+![2.1 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/2.1.1.png)
 
 
 2. Once on the **All Users** landing page, click over to **Create.**  
