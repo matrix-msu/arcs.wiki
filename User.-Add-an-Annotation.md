@@ -8,7 +8,7 @@ An annotation on ARCS means a relation to another resource within or outside of 
 
 2. This will change the viewer to allow you to create a box around the space you would like to annotate by clicking the resource directly and dragging your mouse.
 
-![7.2 Annotated](../images/User%20Tasks%20Annotated/7.2_annotated.png?raw=true)
+![7.2 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/7.2_annotated.png)
 
 3. Once you have completed the box, there will be a pop-up where you can **search a relation** to relate the resource to other documents on the ARCS project. This works the same as a keyword search on ARCS and will pull up resources from across the project for you to select.
 
