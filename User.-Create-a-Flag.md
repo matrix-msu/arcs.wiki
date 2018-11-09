@@ -6,7 +6,7 @@ To create a flag while viewing a resource,
 
 1. Click the **grey flag** within the section that you are flagging
 
-![6.2 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/6.2_annotated.png)
+![6.2 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/6.2_annotation.png)
 
 2. This will open a new window where you can select the **reason** for the flag and **explain** why you are flagging the metadata.
 
@@ -20,4 +20,4 @@ To create a flag while viewing a resource,
 
 4. When your flag is created. the pop-up box will notify you that the flag was successfully submitted.
 
-![6.6 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/6.6_annotated.png)
+![6.6 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/6.6_annotated.pnghttps://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/6.6.png)
