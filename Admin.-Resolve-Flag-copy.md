@@ -26,4 +26,4 @@ To resolve a flag,
 
 6. Next to the Pending menu, you can click **Delete** to remove the flag entirely.
 
-![8.6 Annotated](../images/Admin%20Tasks%20Annotated/8.6_annotated.1.png?raw=true)
+![8.6 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/8.6_annotated.1.png)
