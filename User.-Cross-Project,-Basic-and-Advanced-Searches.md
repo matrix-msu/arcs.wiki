@@ -4,13 +4,13 @@ You can do a Cross-Project Search to find resources across projects with a simpl
 
 1. Enter  your keyword(s) in the **search bar** at the top of the main ARCS landing page. You can enter more than one word or phrase and separate them by a comma.
 
-![18.1 Annotated](../images/User%20Tasks%20Annotated/18.1_annotated.png?raw=true)
+![18.1 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/18.1.png)
 
 a. Note that when entering multiple words, the Keyword Search will generate results where *all* words in the search are present in *any* of the fields. Click the circled question mark next to Keyword Search for more information about this process and specific help with searching dates.
 
 2. This will bring you to the Keyword Search with results from all projects on ARCS.
 
-![18.2.png](../images/User%20Tasks%20Annotated/18.2.png?raw=true)
+![18.2.png](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/18.2.png)
 
 Once your results are generated you can:
 
