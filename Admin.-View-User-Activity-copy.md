@@ -22,7 +22,7 @@ To view user activity,
 
 5.  You can search for a specific user with the **search bar** to the far right of the **User Activity** landing page.
 
-![6.5 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/6.5_annotated.1.pnge)
+![6.5 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/6.5_annotated.1.png)
 
 For detailed information about the activity history of one user,
 
