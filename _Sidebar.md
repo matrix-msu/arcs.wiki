@@ -1,7 +1,9 @@
 <ul>
   <li> Admin Tasks
     <ul>
-      <li>Create New User</li>
+      <a href="https://github.com/matrix-msu/arcs/wiki/Admin.-Create-New-User-copy">
+        <li>Create New User</li>
+      </a>  
       <li>Invite New User</li>
       <li>Approve/Accept New User</li>
       <li>Edit Existing User</li>
@@ -38,4 +40,4 @@
       <li>Cross-Project, Basic and Advanced</li>
     </ul>  
   </li>  
-</ul> 
+</ul>    
