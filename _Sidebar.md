@@ -27,7 +27,7 @@
       </a> 
     </ul>
   </li>
-  <li>User Tasks>    
+  <li>User Tasks</li>    
     <ul>
       <a href="https://github.com/matrix-msu/arcs/wiki/User.-Create-an-ARCS-Account">
         <li>Create ARCS Account</li>
