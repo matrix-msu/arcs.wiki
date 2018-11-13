@@ -1,38 +1,28 @@
-**2. Create New User**
+**7. Accept/Reject Proposed Metadata Edit**
 
-As an administrator account you have the ability to create new users for your ARCS project.
+Because ARCS is centered around user-generated content, users have the ability to add and edit metadata on resources. Administrators have the ability to accept or reject these edits.
 
-To create a New User:
+To approve or reject proposed metadata edits,
+1. Navigate to the drop-down menu under your name and select **Metadata.**
 
-1. Click  **Users**  on the drop-down menu below your name on any ARCS page.
+![7.1 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/7.1_annotated.1.png)
 
-![2.1 Annotated](../images/Admin%20Tasks%20Annotated/2.1_annotated.1.png?raw=true)
+2. This will bring you to a table of the processed edits to metadata across the project. This list will show the **Resource Known Identifier**, the **Username** that made the edit, the **Metadata Known Identifier**, the metadata **Field Name** that was edited, the **Old Value** and the edited **New Value.**
 
+![7.2 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/7.2_annotated.1.png)
 
-2. Once on the **All Users** landing page, click over to **Create.**  
+3. You can sort Metadata edits by resource field using the drop-down menu under **Sort By**.
 
-![2.2 Annotated](../images/Admin%20Tasks%20Annotated/2.2_annotated.1.png?raw=true)
+![7.3 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/7.3_annotated.1.png)
 
-3. Here, you can enter the **name, email** and **password** for the new user account.
+4. You can filter metadata edits by their relative acceptance status: **Pending, Approved,** or **Denied.** Use the drop-down menu to the far right under **All Edits** to do this.
 
-![2.3 Annotated](../images/Admin%20Tasks%20Annotated/2.3_annotated.1.png?raw=true)
+![7.4 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/7.4_annotated.1.png)
 
-4. Select the **project(s)** the account will have access to and their **role** within the project.
+5. To approve a metadata change, simply click **Approve.**
 
-![2.4 Annotated](../images/Admin%20Tasks%20Annotated/2.4_annotated.1.png?raw=true)
+![7.5 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/7.5_annotated.1.png)
 
-a. If you would like to add this user to multiple projects, you can click **Add User to Another Project.**
+6. To reject the change click **Delete.**
 
-![2.5 Annotated](../images/Admin%20Tasks%20Annotated/2.5_annotated.1.png?raw=true)
-
- b. Enter the **Project** and **Role** in the new boxes.
-
-![2.6 Annotated](../images/Admin%20Tasks%20Annotated/2.6_annotated.1.png?raw=true)  
-
-c. If you want to remove a project from a user's account, click **Remove This Project/Role.**
-
-![2.7 Annotated](../images/Admin%20Tasks%20Annotated/2.7_annotated.1.png?raw=true)
-
-5. Click **Create User** to create the account.
-
-![2.8 Annotated](../images/Admin%20Tasks%20Annotated/2.8_annotated.1.png?raw=true)
+![7.6 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/7.6_annotated.1.png)
