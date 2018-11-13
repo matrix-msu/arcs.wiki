@@ -32,4 +32,4 @@ c. If you want to remove a project from a user's account, click **Remove This Pr
 
 5. Click **Invite User** to send the invite to join ARCS.
 
-![3.5 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/3.5_annotated.1.pnge)
+![3.5 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/3.5_annotated.1.png)
