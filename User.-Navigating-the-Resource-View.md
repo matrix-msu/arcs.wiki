@@ -68,7 +68,7 @@ and **rotate.**
 
 The side tray provides information about what is being displayed. There are tabs for Metadata, Details, and Discussions in this tray.
 
-![4.14 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.14_annotated.pnge)
+![4.14 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.14_annotated.png)
 
 
 1. The **Metadata** tab moves from broad to specific as you move from top down, starting with the overall project and moving through seasons, excavations, resource and the subject.
