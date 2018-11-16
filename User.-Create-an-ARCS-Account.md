@@ -6,7 +6,7 @@ To create an account for ARCS:
 
 1. Click on the **Login/Register** button in the top right corner of the Main Page. This will open a Login/Register window.
 
-![1.1 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.5_annotated.2.png)
+![1.1 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/1.1_annotated.png)
 
 2. Click **Register** underneath the Login option.
 
