@@ -23,7 +23,7 @@ The project landing page is the summary of the project. Here you can find the hi
 
 4. Further down the **Project** page is a section of Recent Collections. Here there is a preview of recent collections made by other ARCS users within the project.
 
-![3.3 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/3.3_annotated.png)
+![3.3 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/3.3_annotated.2.png)
 
 
 5. Under the **Recent Collections**, there is a search bar to find other users involved in the ARCS project. If  you are not sure of who the other users are in the project, the search bar will have a drop-down that lists users in alphabetical order.
@@ -50,7 +50,7 @@ On the Resources landing page, you will find all the resources in your project s
 
 3. To view the objects within your specific type, simply click the **blue drop-down arrow** next tot the type title.
 
-![3.8 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/3.8_annotated.png)
+![3.8 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/3.8_annotations.png)
 
 
 4. This will open the drop-down folder housing all resources in that type.
