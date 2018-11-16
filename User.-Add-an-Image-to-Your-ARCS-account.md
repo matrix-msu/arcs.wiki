@@ -4,7 +4,7 @@ You can add a profile picture to your ARCS account to make it easier for other r
 
 1. After logging in, select **Profile** from the drop-down settings under your name.
 
-![2.1 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/2.1_annotated.pnge)
+![2.1 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/2.1_annotated.png)
 
 2. Once at your profile, click **Edit Profile**
 
