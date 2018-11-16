@@ -12,7 +12,7 @@ An annotation on ARCS means a relation to another resource within or outside of 
 
 3. Once you have completed the box, there will be a pop-up where you can **search a relation** to relate the resource to other documents on the ARCS project. This works the same as a keyword search on ARCS and will pull up resources from across the project for you to select.
 
-![7.3 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/7.3_annotated.png)
+![7.3 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/7.3_annotation.png)
 
 4. The pop-up window also has a location where you can **enter a URL.** This can be the stable URL of a resource in your ARCS project or an outside URL that relates to the resource.
 
