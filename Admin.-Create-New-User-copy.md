@@ -15,7 +15,7 @@ To create a New User:
 
 3. Here, you can enter the **name, email** and **password** for the new user account.
 
-![2.3 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/2.3_annotated.1.pnge)
+![2.3 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/2.3_annotated.1.png)
 
 4. Select the **project(s)** the account will have access to and their **role** within the project.
 
