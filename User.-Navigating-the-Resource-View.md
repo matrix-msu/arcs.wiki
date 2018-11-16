@@ -24,7 +24,7 @@ The top tray of the Resource View provides options to work with the data in othe
 
 The object will be displayed in an interactive inset to the left of the page.
 
-![4.5 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.5_annotated.png)
+![4.5 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.5_annotated.2.png)
 
 
 1. Here you can scroll around the image using your mouse.
