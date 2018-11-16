@@ -4,7 +4,7 @@ The interface to view details about a resource is called the **Resource View.** 
 
 The top tray of the Resource View provides options to work with the data in other locations.
 
-![4.1 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.1_annotated.png)
+![4.1 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.1.png)
 
 
 1. You can save the object to a collection by selecting **Add To Collection** and either searching for a known collection or creating a new collection
