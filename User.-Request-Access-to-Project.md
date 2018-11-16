@@ -14,4 +14,4 @@ To request access to a project,
 
 3. A pop-up window will appear...
 
-![12.2 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/12.1_annotated.png)
+![12.2 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/12.2.png)
