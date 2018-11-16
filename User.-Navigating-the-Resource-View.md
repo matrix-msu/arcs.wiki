@@ -19,7 +19,7 @@ The top tray of the Resource View provides options to work with the data in othe
 
 3. By clicking **Export**, you can download the object you are viewing. Exporting a resource will download a folder containing .json files that compromise metadata and the images associated with the resource.
 
-![4.4 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.4_annotated.png)
+![4.4 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/4.4_annotated.2.png)
 
 
 The object will be displayed in an interactive inset to the left of the page.
