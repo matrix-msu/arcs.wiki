@@ -42,7 +42,10 @@
         <li>Navigating the Resource View</li>
       </a>
   <a href="https://github.com/matrix-msu/arcs/wiki/User.-Advanced-Search">  
-        <li>Advanced Search</li>
+        <li>Advanced Search Guidelines</li>
+      </a>
+<a href="https://github.com/matrix-msu/arcs/wiki/User.-Keyword-Search">  
+        <li>Keyword Search Guidelines</li>
       </a>
       <a href="https://github.com/matrix-msu/arcs/wiki/User.-Keyword:Advanced-Search">  
         <li>Keyword/Advanced Search</li>
