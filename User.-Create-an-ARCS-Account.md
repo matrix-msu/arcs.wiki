@@ -13,7 +13,7 @@ To create an account for ARCS:
 ![1.2 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/1.2_annotated.png)
 
 
-3. Enter the required information, including your **name, username, email, desired, password,** and the **project** you wish to register for.
+3. Enter the required information, including your **name, username, email, desired password,** and the **project** you wish to register for.
 
 ![1.3 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/1.3_annotated.png)
 
