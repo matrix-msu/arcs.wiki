@@ -21,12 +21,14 @@ SUBJECT OF OBSERVATION SCHEME -- focuses on the archeological item that is the *
 * Earliest Possible Date of Artifact / Structure
 * Latest Possible Date of Artifact / Structure
 
-Searches involving lists or terms will generate results only all when all terms are present among these fields. For example, a search for “Roman lamp” will return records where both "Roman" **AND** "lamp" appear in the Resource Title **OR** Resource Identifier **OR** Artifact / Structure Type **OR** Artifact / Structure Period, etc.
-
 __To search dates, enter the data as follows__
 * Complete year (e.g. 1972 and not 72)
 * Month and year (e.g. March 1972 and not 3/1972)
 * Full date in year, month, day format -- YYYY/MM/DD -- (e.g. 1972/03/15 and not 3/15/72)
+
+Searches involving lists or terms will generate results only all when all terms are present among these fields.
+
+> For example, a search for “Roman lamp” will return records where both "Roman" **AND** "lamp" appear in the Resource Title **OR** Resource Identifier **OR** Artifact / Structure Type **OR** Artifact / Structure Period, etc.
 
 Results of a Keyword search can be filtered according to Season, Resource Type, Excavation Units and Creator. For specific definitions of these expressions, consult the ARCSCore Metadata Scheme [[https://github.com/matrix-msu/ARCSCore/wiki](https://github.com/matrix-msu/ARCSCore/wiki)]
 
