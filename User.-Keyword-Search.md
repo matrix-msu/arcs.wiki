@@ -32,4 +32,4 @@ Searches involving lists or terms will generate results only all when all terms 
 
 Results of a Keyword search can be filtered according to Season, Resource Type, Excavation Units and Creator. For specific definitions of these expressions, consult the ARCSCore Metadata Scheme [[https://github.com/matrix-msu/ARCSCore/wiki](https://github.com/matrix-msu/ARCSCore/wiki)]
 
-Note too that searching across projects in ARCS is currently only possible by means of a Keyword Search.
+Note: Searching across projects in ARCS is currently only possible by means of a Keyword Search.
