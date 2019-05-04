@@ -1,4 +1,4 @@
-**Keyword Search**
+**Keyword Search**: Fields and Logic
 
 For those seeking to gain a more general sense of the resources within a project or across projects, a Keyword Search is recommended.
 
