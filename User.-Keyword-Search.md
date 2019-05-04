@@ -14,27 +14,21 @@ RESOURCE SCHEME -- focuses on 1 archival **Resource** (document, map, photograph
 
 SUBJECT OF OBSERVATION SCHEME -- focuses on the archeological item that is the **topic of study** in the archival document
 
-Artifact / Structure
-
-Classification Artifact / Structure
-
-Type Artifact / Structure
-
-Material Manufacturing Technique Artifact / Structure
-
-Period Earliest Possible Date of Artifact / Structure
-
-Latest Possible Date of Artifact / Structure
+* Artifact / Structure Classification 
+* Artifact / Structure Type
+ * Artifact / Structure Material *  
+ * Artifact / Manufacturing Technique 
+* Artifact / Structure Period 
+* Earliest Possible Date of Artifact / Structure
+* Latest Possible Date of Artifact / Structure
 
 Searches involving lists or terms will generate results only all when all terms are present among these fields. For example, a search for “Roman lamp” will return records where both "Roman" **AND** "lamp" appear in the Resource Title **OR** Resource Identifier **OR** Artifact / Structure Type **OR** Artifact / Structure Period, etc.
 
 __To search dates, enter the data as follows__
 
-Complete year (e.g. 1972 and not 72)
-
-Month and year (e.g. March 1972 and not 3/1972)
-
-Full date in year, month, day format (e.g. 1972/03/15 and not 3/15/72)
+* Complete year (e.g. 1972 and not 72)
+* Month and year (e.g. March 1972 and not 3/1972)
+* Full date in year, month, day format (e.g. 1972/03/15 and not 3/15/72)
 
 Results of a Keyword search can be filtered according to Season, Resource Type, Excavation Units and Creator. For specific definitions of these expressions, consult the ARCSCore Metadata Scheme [https://github.com/matrix-msu/ARCSCore/wiki]
 
