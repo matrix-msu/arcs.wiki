@@ -16,7 +16,7 @@ SUBJECT OF OBSERVATION SCHEME -- focuses on the archeological item that is the *
 
 * Artifact / Structure Classification 
 * Artifact / Structure Type
- * Artifact / Structure Material *  
+ * Artifact / Structure Material  
  * Artifact / Manufacturing Technique 
 * Artifact / Structure Period 
 * Earliest Possible Date of Artifact / Structure
