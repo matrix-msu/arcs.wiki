@@ -7,15 +7,10 @@ Keyword Searches query only 13 of all the possible fields that describe resource
 RESOURCE SCHEME -- focuses on 1 archival **Resource** (document, map, photograph, etc.) created during the archaeological field research process
 
 Resource Title
-
 Resource Identifier 
-
 Resource Type
-
 Earliest Date of Resource
-
 Latest Date of Resource
-
 Accession/Catalog Number(s)
 
 SUBJECT OF OBSERVATION SCHEME -- focuses on the archeological item that is the **topic of study** in the archival document
