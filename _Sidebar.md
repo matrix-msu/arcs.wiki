@@ -1,6 +1,9 @@
 <ul>
   <li> Admin Tasks
     <ul>
+ <a href="https://github.com/matrix-msu/arcs/wiki/Admin.-ARCS-User-Account-Types">
+        <li>ARCS User Account Types</li>
+      </a> 
       <a href="https://github.com/matrix-msu/arcs/wiki/Admin.-Create-New-User-copy">
         <li>Create New User</li>
       </a>  
