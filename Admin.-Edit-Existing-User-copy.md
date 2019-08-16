@@ -1,6 +1,6 @@
 **5. Edit Existing User**
 
-Administrators have the ability to edit existing users on ARCS. (I don't know the larger benefit of this to expand upon this intro) To edit existing users,
+Administrators have the ability to edit existing users on ARCS. To edit existing users,
 
 1. Navigate to the **All Users** landing page via the **Users** tab from the drop-down menu below your name.
 
