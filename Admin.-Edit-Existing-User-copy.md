@@ -10,5 +10,4 @@ Administrators have the ability to edit existing users on ARCS. To edit existing
 
 ![5.2 Annotated](https://raw.githubusercontent.com/matrix-msu/arcs/master/Images1/Admin%20Tasks%20Annotated/5.2_annotated.1.png)
 
-3. This will bring you to the profile of that user where  you can view and **can you edit?**
-4. **There does not appear to be any editing functions on user profiles from the admin account I am working on.**
+3. This will bring you to the profile of that user where you can view and edit the user's Username, Email, Role (admin | moderator | researcher), and Password. 
